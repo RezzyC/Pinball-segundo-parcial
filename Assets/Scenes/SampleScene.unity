@@ -562,11 +562,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66c11b8425113064183b974ebb974aeb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paddle
-  restAngle: 0
-  pressedAngle: 45
-  motorSpeed: 1000
-  maxMotorTorque: 1000
-  inputAction: 
 --- !u!64 &56782986
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -13472,7 +13467,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -1202, y: -383}
+  m_AnchoredPosition: {x: -691.7, y: -226.6}
   m_SizeDelta: {x: 160, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1470141661
@@ -15069,11 +15064,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66c11b8425113064183b974ebb974aeb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paddle
-  restAngle: 0
-  pressedAngle: 45
-  motorSpeed: 1000
-  maxMotorTorque: 1000
-  inputAction: 
 --- !u!1 &1861131179
 GameObject:
   m_ObjectHideFlags: 0
